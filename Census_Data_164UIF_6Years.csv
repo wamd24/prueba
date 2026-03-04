@@ -1,0 +1,985 @@
+year,country,iso3,region,risk_score,ros_received,ros_analyzed,intl_received,intl_answered,intl_sent,uif_staff,description
+2014,Thailand,THA,Asia,34.6,561,411,102,57,116,22,Thailand (THA) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Thailand,THA,Asia,31.9,638,502,145,80,110,23,Thailand (THA) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Thailand,THA,Asia,24.0,662,491,119,93,145,23,Thailand (THA) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Thailand,THA,Asia,30.0,754,592,131,78,135,25,Thailand (THA) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Thailand,THA,Asia,28.5,681,547,150,91,121,26,Thailand (THA) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Thailand,THA,Asia,31.5,925,688,129,79,151,25,Thailand (THA) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,"Venezuela, Bolivarian Republic of",VEN,Americas,34.4,2643,1731,160,105,151,218,"Venezuela, Bolivarian Republic of (VEN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2016,"Venezuela, Bolivarian Republic of",VEN,Americas,33.2,2451,1573,140,98,154,245,"Venezuela, Bolivarian Republic of (VEN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2018,"Venezuela, Bolivarian Republic of",VEN,Americas,28.9,2922,2171,174,117,198,264,"Venezuela, Bolivarian Republic of (VEN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2020,"Venezuela, Bolivarian Republic of",VEN,Americas,40.5,3108,1831,184,111,224,254,"Venezuela, Bolivarian Republic of (VEN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2022,"Venezuela, Bolivarian Republic of",VEN,Americas,37.6,3370,1958,219,148,252,252,"Venezuela, Bolivarian Republic of (VEN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2024,"Venezuela, Bolivarian Republic of",VEN,Americas,32.3,3695,2371,207,149,168,242,"Venezuela, Bolivarian Republic of (VEN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2014,Rwanda,RWA,Africa,11.0,684,572,512,489,437,109,Rwanda (RWA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Rwanda,RWA,Africa,17.0,732,543,486,456,572,116,Rwanda (RWA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Rwanda,RWA,Africa,20.4,831,619,598,514,478,130,Rwanda (RWA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Rwanda,RWA,Africa,26.2,770,461,664,603,573,124,Rwanda (RWA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Rwanda,RWA,Africa,17.8,872,630,719,679,609,114,Rwanda (RWA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Rwanda,RWA,Africa,14.8,921,755,712,635,773,118,Rwanda (RWA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Haiti,HTI,Americas,25.9,1165,842,190,145,215,136,Haiti (HTI) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Haiti,HTI,Americas,17.2,1139,872,264,239,273,125,Haiti (HTI) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Haiti,HTI,Americas,29.9,1316,874,276,206,338,130,Haiti (HTI) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Haiti,HTI,Americas,25.0,1399,1069,251,184,272,140,Haiti (HTI) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Haiti,HTI,Americas,25.2,1283,949,227,172,244,156,Haiti (HTI) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Haiti,HTI,Americas,26.6,1240,810,263,219,318,131,Haiti (HTI) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Maldives,MDV,Other,25.9,2039,1641,77,51,72,38,Maldives (MDV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Maldives,MDV,Other,24.5,2174,1963,82,47,85,46,Maldives (MDV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Maldives,MDV,Other,27.4,2370,2021,112,64,128,44,Maldives (MDV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Maldives,MDV,Other,32.5,2816,2186,98,54,78,45,Maldives (MDV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Maldives,MDV,Other,27.9,2020,1569,95,62,82,46,Maldives (MDV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Maldives,MDV,Other,23.8,2488,2306,116,65,117,44,Maldives (MDV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,"Bolivia, Plurinational State of",BOL,Americas,39.7,1861,1170,346,198,384,95,"Bolivia, Plurinational State of (BOL) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2016,"Bolivia, Plurinational State of",BOL,Americas,28.3,2101,1382,353,279,353,106,"Bolivia, Plurinational State of (BOL) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2018,"Bolivia, Plurinational State of",BOL,Americas,35.2,1678,1187,306,176,339,102,"Bolivia, Plurinational State of (BOL) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2020,"Bolivia, Plurinational State of",BOL,Americas,31.9,2044,1461,406,260,382,101,"Bolivia, Plurinational State of (BOL) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2022,"Bolivia, Plurinational State of",BOL,Americas,33.2,2115,1415,408,272,317,115,"Bolivia, Plurinational State of (BOL) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2024,"Bolivia, Plurinational State of",BOL,Americas,33.3,2200,1460,502,337,404,97,"Bolivia, Plurinational State of (BOL) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2014,Anguilla,AIA,Other,39.9,247,161,221,119,178,176,Anguilla (AIA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Anguilla,AIA,Other,33.6,220,162,226,130,251,194,Anguilla (AIA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Anguilla,AIA,Other,43.8,233,141,167,85,181,176,Anguilla (AIA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Anguilla,AIA,Other,40.5,251,170,172,85,181,193,Anguilla (AIA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Anguilla,AIA,Other,39.6,267,172,243,135,288,204,Anguilla (AIA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Anguilla,AIA,Other,39.8,267,187,235,113,204,197,Anguilla (AIA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Antigua and Barbuda,ATG,Other,33.9,1848,1288,802,494,747,203,Antigua and Barbuda (ATG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Antigua and Barbuda,ATG,Other,35.5,1728,1197,769,451,636,190,Antigua and Barbuda (ATG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Antigua and Barbuda,ATG,Other,39.4,2087,1539,999,445,872,184,Antigua and Barbuda (ATG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Antigua and Barbuda,ATG,Other,48.1,2187,1299,875,373,840,181,Antigua and Barbuda (ATG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Antigua and Barbuda,ATG,Other,32.6,1864,1336,895,557,970,200,Antigua and Barbuda (ATG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Antigua and Barbuda,ATG,Other,41.8,2393,1506,959,503,1197,192,Antigua and Barbuda (ATG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Gibraltar,GIB,Other,31.2,1402,1026,501,318,388,56,Gibraltar (GIB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Gibraltar,GIB,Other,25.2,1206,855,556,443,464,56,Gibraltar (GIB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Gibraltar,GIB,Other,32.6,1636,1194,598,362,484,56,Gibraltar (GIB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Gibraltar,GIB,Other,34.3,1594,1060,584,378,728,57,Gibraltar (GIB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Gibraltar,GIB,Other,38.5,1545,1022,757,422,758,59,Gibraltar (GIB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Gibraltar,GIB,Other,36.4,1429,853,593,406,739,51,Gibraltar (GIB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Romania,ROU,Europe,33.0,758,615,290,144,300,119,Romania (ROU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Romania,ROU,Europe,37.6,689,554,334,135,314,126,Romania (ROU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Romania,ROU,Europe,29.7,749,613,322,181,344,136,Romania (ROU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Romania,ROU,Europe,25.9,856,785,304,160,374,131,Romania (ROU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Romania,ROU,Europe,39.5,759,553,275,125,248,129,Romania (ROU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Romania,ROU,Europe,26.8,1013,873,375,215,409,144,Romania (ROU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Mauritania,MRT,Other,38.7,1108,777,664,335,626,66,Mauritania (MRT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Mauritania,MRT,Other,33.6,1289,902,964,599,948,65,Mauritania (MRT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Mauritania,MRT,Other,37.7,1482,969,899,527,852,67,Mauritania (MRT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Mauritania,MRT,Other,38.0,1112,744,815,457,735,64,Mauritania (MRT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Mauritania,MRT,Other,35.3,1185,846,957,540,1043,68,Mauritania (MRT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Mauritania,MRT,Other,40.2,1375,1020,1045,442,1061,65,Mauritania (MRT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Lesotho,LSO,Other,14.9,436,392,438,347,514,133,Lesotho (LSO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Lesotho,LSO,Other,29.9,535,405,482,305,512,122,Lesotho (LSO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Lesotho,LSO,Other,17.1,457,390,539,431,510,137,Lesotho (LSO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Lesotho,LSO,Other,24.4,445,330,530,410,486,123,Lesotho (LSO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Lesotho,LSO,Other,19.1,560,457,593,475,456,139,Lesotho (LSO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Lesotho,LSO,Other,26.2,481,357,503,369,577,126,Lesotho (LSO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Oman,OMN,Other,21.2,2225,1963,122,82,136,108,Oman (OMN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Oman,OMN,Other,19.0,2403,2053,119,90,113,102,Oman (OMN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Oman,OMN,Other,22.1,2449,2096,114,78,142,101,Oman (OMN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Oman,OMN,Other,24.1,2940,2362,98,69,78,96,Oman (OMN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Oman,OMN,Other,28.2,2860,2404,123,70,125,111,Oman (OMN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Oman,OMN,Other,23.8,3003,2433,111,78,107,99,Oman (OMN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Poland,POL,Europe,41.9,1085,662,156,85,175,201,Poland (POL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Poland,POL,Europe,48.8,1198,714,227,93,178,220,Poland (POL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Poland,POL,Europe,46.9,1090,649,170,77,167,194,Poland (POL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Poland,POL,Europe,45.2,1351,736,208,115,251,199,Poland (POL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Poland,POL,Europe,48.6,1388,740,181,89,217,196,Poland (POL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Poland,POL,Europe,51.6,1513,812,181,76,173,221,Poland (POL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Niger,NER,Other,18.1,1188,1055,389,286,426,54,Niger (NER) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Niger,NER,Other,16.6,1436,1311,329,243,355,59,Niger (NER) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Niger,NER,Other,28.6,1545,1154,458,309,490,50,Niger (NER) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Niger,NER,Other,24.5,1637,1395,476,303,380,61,Niger (NER) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Niger,NER,Other,16.1,1588,1439,483,366,404,62,Niger (NER) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Niger,NER,Other,23.3,1911,1636,412,271,478,63,Niger (NER) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Kuwait,KWT,Asia,37.1,165,90,591,432,471,38,Kuwait (KWT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Kuwait,KWT,Asia,28.4,172,110,621,503,622,43,Kuwait (KWT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Kuwait,KWT,Asia,33.9,167,98,728,548,581,43,Kuwait (KWT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Kuwait,KWT,Asia,29.3,170,118,730,527,815,47,Kuwait (KWT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Kuwait,KWT,Asia,32.7,229,120,735,628,748,42,Kuwait (KWT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Kuwait,KWT,Asia,32.8,206,122,610,469,578,44,Kuwait (KWT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,India,IND,Asia,21.4,3104,2191,688,608,726,127,India (IND) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,India,IND,Asia,24.8,3095,1944,754,681,834,125,India (IND) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,India,IND,Asia,24.4,3342,2132,526,473,604,122,India (IND) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,India,IND,Asia,20.1,4539,2956,833,816,698,122,India (IND) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,India,IND,Asia,29.3,4198,2192,613,572,693,127,India (IND) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,India,IND,Asia,24.7,4290,2588,772,723,740,118,India (IND) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Barbados,BRB,Other,16.8,963,937,432,285,435,119,Barbados (BRB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Barbados,BRB,Other,16.1,1120,1075,485,335,560,125,Barbados (BRB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Barbados,BRB,Other,14.9,1293,1257,704,495,589,120,Barbados (BRB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Barbados,BRB,Other,15.7,1199,1175,593,401,557,121,Barbados (BRB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Barbados,BRB,Other,15.4,1067,1014,537,386,602,113,Barbados (BRB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Barbados,BRB,Other,15.9,1211,1181,683,463,623,131,Barbados (BRB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Dominica,DMA,Other,38.5,1840,940,576,428,444,136,Dominica (DMA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Dominica,DMA,Other,33.8,1742,954,678,544,755,144,Dominica (DMA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Dominica,DMA,Other,35.9,2266,1114,711,585,721,141,Dominica (DMA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Dominica,DMA,Other,34.6,2045,1160,558,424,675,158,Dominica (DMA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Dominica,DMA,Other,40.3,2600,1334,814,570,1007,157,Dominica (DMA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Dominica,DMA,Other,39.5,2031,1207,773,478,814,160,Dominica (DMA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Central African Republic,CAF,Other,24.7,1533,1377,311,179,336,195,Central African Republic (CAF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Central African Republic,CAF,Other,27.1,1407,1200,299,173,356,171,Central African Republic (CAF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Central African Republic,CAF,Other,24.3,1790,1598,306,181,272,194,Central African Republic (CAF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Central African Republic,CAF,Other,20.5,1798,1601,357,242,437,189,Central African Republic (CAF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Central African Republic,CAF,Other,25.3,1772,1696,379,186,306,209,Central African Republic (CAF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Central African Republic,CAF,Other,34.4,2063,1664,388,183,431,188,Central African Republic (CAF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Uruguay,URY,Americas,34.9,2130,1295,365,257,426,171,Uruguay (URY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Uruguay,URY,Americas,37.5,1964,1246,288,177,247,155,Uruguay (URY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Uruguay,URY,Americas,29.9,2141,1499,348,244,370,151,Uruguay (URY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Uruguay,URY,Americas,38.2,2476,1659,326,181,305,186,Uruguay (URY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Uruguay,URY,Americas,45.5,2788,1623,339,169,374,158,Uruguay (URY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Uruguay,URY,Americas,42.5,2784,1545,377,226,459,160,Uruguay (URY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Hungary,HUN,Europe,18.7,1184,1159,64,39,62,26,Hungary (HUN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Hungary,HUN,Europe,27.2,1009,959,46,21,55,29,Hungary (HUN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Hungary,HUN,Europe,20.1,1292,1243,65,39,59,25,Hungary (HUN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Hungary,HUN,Europe,27.3,1147,919,66,42,54,26,Hungary (HUN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Hungary,HUN,Europe,26.1,1351,1153,70,42,56,31,Hungary (HUN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Hungary,HUN,Europe,24.7,1215,1122,68,37,63,30,Hungary (HUN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Mauritius,MUS,Other,43.7,1721,1025,298,156,330,147,Mauritius (MUS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Mauritius,MUS,Other,41.3,2023,1235,332,185,300,143,Mauritius (MUS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Mauritius,MUS,Other,43.2,1587,958,286,150,247,164,Mauritius (MUS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Mauritius,MUS,Other,46.2,2170,1331,280,125,276,175,Mauritius (MUS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Mauritius,MUS,Other,45.1,1694,855,284,171,274,160,Mauritius (MUS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Mauritius,MUS,Other,46.8,1910,1100,353,169,427,160,Mauritius (MUS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Liberia,LBR,Other,29.1,1876,1171,421,342,449,105,Liberia (LBR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Liberia,LBR,Other,29.8,2018,1283,496,388,596,117,Liberia (LBR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Liberia,LBR,Other,24.4,2324,1337,584,570,551,125,Liberia (LBR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Liberia,LBR,Other,26.3,2212,1422,512,436,558,113,Liberia (LBR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Liberia,LBR,Other,31.9,2392,1360,506,414,411,121,Liberia (LBR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Liberia,LBR,Other,32.8,2389,1405,599,464,451,137,Liberia (LBR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Eritrea,ERI,Other,34.0,1286,708,736,585,848,183,Eritrea (ERI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Eritrea,ERI,Other,26.0,1201,795,837,700,804,195,Eritrea (ERI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Eritrea,ERI,Other,37.8,1222,695,1051,723,818,200,Eritrea (ERI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Eritrea,ERI,Other,32.0,1413,972,1051,704,819,193,Eritrea (ERI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Eritrea,ERI,Other,38.6,1530,802,1119,811,1064,207,Eritrea (ERI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Eritrea,ERI,Other,39.6,1296,628,828,621,635,224,Eritrea (ERI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Netherlands,NLD,Europe,14.4,1748,1584,801,636,885,192,Netherlands (NLD) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Netherlands,NLD,Europe,21.1,1887,1681,693,461,651,194,Netherlands (NLD) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Netherlands,NLD,Europe,19.1,2047,2006,689,413,801,212,Netherlands (NLD) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Netherlands,NLD,Europe,26.0,2438,2149,703,398,749,200,Netherlands (NLD) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Netherlands,NLD,Europe,11.0,2539,2470,757,597,589,210,Netherlands (NLD) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Netherlands,NLD,Europe,27.5,2520,2165,826,464,904,206,Netherlands (NLD) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Trinidad and Tobago,TTO,Other,21.1,2006,1863,541,335,581,113,Trinidad and Tobago (TTO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Trinidad and Tobago,TTO,Other,15.0,2344,2156,442,338,334,134,Trinidad and Tobago (TTO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Trinidad and Tobago,TTO,Other,15.3,2738,2596,463,335,558,140,Trinidad and Tobago (TTO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Trinidad and Tobago,TTO,Other,17.1,2278,2119,548,386,414,142,Trinidad and Tobago (TTO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Trinidad and Tobago,TTO,Other,15.5,2198,2034,586,438,466,122,Trinidad and Tobago (TTO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Trinidad and Tobago,TTO,Other,12.2,2673,2573,570,441,518,132,Trinidad and Tobago (TTO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Christmas Island,CXR,Other,16.9,2118,1668,103,91,109,94,Christmas Island (CXR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Christmas Island,CXR,Other,20.2,1867,1353,80,71,68,93,Christmas Island (CXR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Christmas Island,CXR,Other,11.0,1906,1627,76,71,71,94,Christmas Island (CXR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Christmas Island,CXR,Other,19.3,2009,1502,100,88,105,92,Christmas Island (CXR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Christmas Island,CXR,Other,20.8,2056,1503,105,91,108,94,Christmas Island (CXR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Christmas Island,CXR,Other,19.4,2189,1731,97,80,106,103,Christmas Island (CXR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Suriname,SUR,Other,20.3,2444,2192,590,398,460,272,Suriname (SUR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Suriname,SUR,Other,18.4,2079,1950,554,370,444,256,Suriname (SUR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Suriname,SUR,Other,14.7,2864,2807,623,434,471,263,Suriname (SUR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Suriname,SUR,Other,24.0,2954,2535,701,449,553,267,Suriname (SUR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Suriname,SUR,Other,21.5,2995,2553,883,620,777,259,Suriname (SUR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Suriname,SUR,Other,21.9,3290,2777,956,674,1182,269,Suriname (SUR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Gabon,GAB,Other,34.2,3876,2943,838,447,771,254,Gabon (GAB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Gabon,GAB,Other,34.7,4376,3270,777,418,676,273,Gabon (GAB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Gabon,GAB,Other,27.0,3945,3087,714,475,804,232,Gabon (GAB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Gabon,GAB,Other,28.4,3942,3238,732,430,601,264,Gabon (GAB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Gabon,GAB,Other,33.7,3886,2974,963,519,937,281,Gabon (GAB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Gabon,GAB,Other,38.4,5684,4293,950,424,789,260,Gabon (GAB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Georgia,GEO,Other,40.7,3229,2015,577,320,549,229,Georgia (GEO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Georgia,GEO,Other,37.4,2946,2082,496,262,513,240,Georgia (GEO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Georgia,GEO,Other,46.9,3557,2139,437,194,440,224,Georgia (GEO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Georgia,GEO,Other,41.3,3633,2351,527,271,421,239,Georgia (GEO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Georgia,GEO,Other,37.8,3757,2566,507,278,460,225,Georgia (GEO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Georgia,GEO,Other,45.8,3149,2004,482,206,402,236,Georgia (GEO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Sierra Leone,SLE,Other,24.5,284,228,46,32,53,40,Sierra Leone (SLE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Sierra Leone,SLE,Other,23.1,316,264,45,31,52,42,Sierra Leone (SLE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Sierra Leone,SLE,Other,26.2,300,260,55,32,52,40,Sierra Leone (SLE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Sierra Leone,SLE,Other,34.2,303,228,48,26,59,39,Sierra Leone (SLE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Sierra Leone,SLE,Other,21.3,323,270,44,32,44,44,Sierra Leone (SLE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Sierra Leone,SLE,Other,34.2,347,245,65,39,69,46,Sierra Leone (SLE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Saint Vincent and the Grenadines,VCT,Other,14.6,2095,1812,271,228,265,128,Saint Vincent and the Grenadines (VCT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Saint Vincent and the Grenadines,VCT,Other,16.8,1857,1599,394,314,433,116,Saint Vincent and the Grenadines (VCT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Saint Vincent and the Grenadines,VCT,Other,13.8,2006,1876,356,275,350,123,Saint Vincent and the Grenadines (VCT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Saint Vincent and the Grenadines,VCT,Other,16.2,2530,2245,406,316,390,129,Saint Vincent and the Grenadines (VCT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Saint Vincent and the Grenadines,VCT,Other,17.0,1976,1746,434,332,379,135,Saint Vincent and the Grenadines (VCT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Saint Vincent and the Grenadines,VCT,Other,18.5,2440,2196,315,224,344,141,Saint Vincent and the Grenadines (VCT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,San Marino,SMR,Other,13.9,524,482,472,372,363,110,San Marino (SMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,San Marino,SMR,Other,18.8,508,434,362,275,346,106,San Marino (SMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,San Marino,SMR,Other,22.6,486,414,518,352,536,116,San Marino (SMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,San Marino,SMR,Other,10.7,525,477,371,324,438,116,San Marino (SMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,San Marino,SMR,Other,17.4,456,400,461,352,527,120,San Marino (SMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,San Marino,SMR,Other,15.2,562,471,455,391,513,125,San Marino (SMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,United Arab Emirates,ARE,Asia,31.5,2474,1737,1098,728,1312,232,United Arab Emirates (ARE) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,United Arab Emirates,ARE,Asia,24.8,2694,2260,834,539,950,263,United Arab Emirates (ARE) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,United Arab Emirates,ARE,Asia,31.4,2522,1953,1128,651,1318,228,United Arab Emirates (ARE) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,United Arab Emirates,ARE,Asia,27.8,3099,2327,899,618,765,267,United Arab Emirates (ARE) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,United Arab Emirates,ARE,Asia,27.8,2773,1896,1060,816,1181,277,United Arab Emirates (ARE) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,United Arab Emirates,ARE,Asia,21.8,3455,2606,1139,929,902,273,United Arab Emirates (ARE) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Algeria,DZA,Africa,26.5,1251,1070,895,526,969,41,Algeria (DZA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Algeria,DZA,Africa,33.7,1153,882,985,530,1177,49,Algeria (DZA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Algeria,DZA,Africa,38.7,1279,882,1177,610,948,50,Algeria (DZA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Algeria,DZA,Africa,32.2,1430,979,1037,694,980,45,Algeria (DZA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Algeria,DZA,Africa,41.2,1236,896,943,397,1094,49,Algeria (DZA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Algeria,DZA,Africa,45.0,1563,1028,1114,466,1377,48,Algeria (DZA) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Kiribati,KIR,Other,22.7,2365,1788,121,96,123,161,Kiribati (KIR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Kiribati,KIR,Other,25.9,2910,2152,155,115,121,160,Kiribati (KIR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Kiribati,KIR,Other,28.2,2999,1928,137,111,149,197,Kiribati (KIR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Kiribati,KIR,Other,32.6,3055,1869,188,141,147,174,Kiribati (KIR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Kiribati,KIR,Other,30.1,3148,2241,174,119,180,205,Kiribati (KIR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Kiribati,KIR,Other,28.7,3391,2215,196,154,227,184,Kiribati (KIR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Panama,PAN,Americas,25.1,1993,1926,172,83,178,41,Panama (PAN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Panama,PAN,Americas,31.3,2138,1695,179,100,178,38,Panama (PAN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Panama,PAN,Americas,26.9,2579,2222,194,111,196,43,Panama (PAN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Panama,PAN,Americas,32.8,2313,1909,182,88,175,43,Panama (PAN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Panama,PAN,Americas,31.1,2523,2136,244,121,186,41,Panama (PAN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Panama,PAN,Americas,19.1,2968,2829,248,157,206,48,Panama (PAN) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Chad,TCD,Other,36.5,2424,1588,437,267,356,78,Chad (TCD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Chad,TCD,Other,33.3,2598,1635,543,387,503,75,Chad (TCD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Chad,TCD,Other,39.6,2639,1304,443,327,344,86,Chad (TCD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Chad,TCD,Other,37.9,2253,1209,531,384,523,90,Chad (TCD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Chad,TCD,Other,39.1,2271,1198,601,426,565,85,Chad (TCD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Chad,TCD,Other,41.1,2663,1402,542,361,553,83,Chad (TCD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Tonga,TON,Other,23.6,2171,2042,477,262,494,165,Tonga (TON) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Tonga,TON,Other,29.4,2431,2128,558,279,519,158,Tonga (TON) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Tonga,TON,Other,25.2,3062,2669,607,362,660,187,Tonga (TON) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Tonga,TON,Other,26.5,2807,2506,486,264,541,182,Tonga (TON) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Tonga,TON,Other,26.7,2501,2050,572,359,603,179,Tonga (TON) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Tonga,TON,Other,22.6,3366,2931,514,337,419,180,Tonga (TON) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Mozambique,MOZ,Other,37.9,1668,1326,103,42,102,140,Mozambique (MOZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Mozambique,MOZ,Other,34.1,1420,1029,145,84,153,162,Mozambique (MOZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Mozambique,MOZ,Other,42.7,1770,1158,112,53,110,162,Mozambique (MOZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Mozambique,MOZ,Other,46.5,1962,1259,153,62,137,169,Mozambique (MOZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Mozambique,MOZ,Other,43.1,1977,1346,148,64,137,152,Mozambique (MOZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Mozambique,MOZ,Other,39.3,1882,1294,159,81,164,169,Mozambique (MOZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Palau,PLW,Other,41.9,1993,1190,456,256,447,132,Palau (PLW) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Palau,PLW,Other,42.9,2303,1508,581,272,536,125,Palau (PLW) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Palau,PLW,Other,37.0,2208,1422,526,322,523,141,Palau (PLW) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Palau,PLW,Other,47.1,1976,1157,614,283,601,120,Palau (PLW) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Palau,PLW,Other,45.4,2180,1303,708,342,676,146,Palau (PLW) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Palau,PLW,Other,50.0,2117,1048,668,338,691,143,Palau (PLW) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Germany,DEU,Europe,24.6,1743,1071,527,487,623,37,Germany (DEU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Germany,DEU,Europe,22.2,1798,1212,587,531,553,41,Germany (DEU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Germany,DEU,Europe,22.2,2530,1804,422,362,351,40,Germany (DEU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Germany,DEU,Europe,23.8,2122,1508,583,481,582,39,Germany (DEU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Germany,DEU,Europe,24.6,2209,1620,538,419,446,37,Germany (DEU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Germany,DEU,Europe,23.9,2453,1653,578,501,642,46,Germany (DEU) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,French Guiana,GUF,Other,32.6,1102,945,679,306,723,231,French Guiana (GUF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,French Guiana,GUF,Other,24.6,1212,1126,594,321,542,245,French Guiana (GUF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,French Guiana,GUF,Other,23.0,1007,919,634,378,716,247,French Guiana (GUF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,French Guiana,GUF,Other,28.8,1310,1157,883,444,817,277,French Guiana (GUF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,French Guiana,GUF,Other,27.3,1264,1167,721,352,758,263,French Guiana (GUF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,French Guiana,GUF,Other,32.1,1329,1129,744,350,677,292,French Guiana (GUF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Philippines,PHL,Asia,16.7,3076,2770,1147,862,945,114,Philippines (PHL) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Philippines,PHL,Asia,17.1,2669,2305,1283,1009,1238,126,Philippines (PHL) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Philippines,PHL,Asia,12.1,3261,3065,1124,904,1088,130,Philippines (PHL) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Philippines,PHL,Asia,22.9,3233,2767,1524,1017,1596,116,Philippines (PHL) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Philippines,PHL,Asia,25.8,3023,2592,1473,885,1552,126,Philippines (PHL) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Philippines,PHL,Asia,18.6,3718,3187,1352,1028,1522,140,Philippines (PHL) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Zambia,ZMB,Other,35.7,2630,1919,483,259,579,19,Zambia (ZMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Zambia,ZMB,Other,24.3,2552,2166,496,320,462,19,Zambia (ZMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Zambia,ZMB,Other,25.8,2850,2358,570,364,540,24,Zambia (ZMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Zambia,ZMB,Other,29.0,2811,2179,459,289,538,23,Zambia (ZMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Zambia,ZMB,Other,28.5,2902,2322,659,402,653,25,Zambia (ZMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Zambia,ZMB,Other,27.7,3042,2640,553,302,636,21,Zambia (ZMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Portugal,PRT,Europe,27.4,2810,2033,596,434,739,197,Portugal (PRT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Portugal,PRT,Europe,17.5,2384,1898,453,390,384,229,Portugal (PRT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Portugal,PRT,Europe,27.9,2901,2164,544,376,424,233,Portugal (PRT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Portugal,PRT,Europe,21.9,2588,1988,588,468,595,205,Portugal (PRT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Portugal,PRT,Europe,19.1,2906,2256,703,597,575,233,Portugal (PRT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Portugal,PRT,Europe,24.7,3028,2206,566,443,680,220,Portugal (PRT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Russian Federation,RUS,Europe,29.0,1529,1054,286,210,312,18,Russian Federation (RUS) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Russian Federation,RUS,Europe,33.1,1476,909,315,231,353,20,Russian Federation (RUS) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Russian Federation,RUS,Europe,34.7,1339,809,282,201,276,20,Russian Federation (RUS) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Russian Federation,RUS,Europe,34.5,1488,922,338,236,259,21,Russian Federation (RUS) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Russian Federation,RUS,Europe,36.7,1481,997,358,209,406,19,Russian Federation (RUS) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Russian Federation,RUS,Europe,35.5,1814,989,280,215,227,21,Russian Federation (RUS) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Norfolk Island,NFK,Other,35.2,536,451,417,172,493,116,Norfolk Island (NFK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Norfolk Island,NFK,Other,24.0,580,550,390,207,355,122,Norfolk Island (NFK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Norfolk Island,NFK,Other,31.5,652,581,354,153,274,122,Norfolk Island (NFK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Norfolk Island,NFK,Other,23.5,691,677,336,169,345,117,Norfolk Island (NFK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Norfolk Island,NFK,Other,38.0,670,565,433,150,514,132,Norfolk Island (NFK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Norfolk Island,NFK,Other,28.2,644,611,357,156,314,137,Norfolk Island (NFK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Bulgaria,BGR,Europe,29.0,377,324,1307,689,1356,311,Bulgaria (BGR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Bulgaria,BGR,Europe,29.7,412,366,1331,635,1590,336,Bulgaria (BGR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Bulgaria,BGR,Europe,38.8,418,320,1676,711,1296,349,Bulgaria (BGR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Bulgaria,BGR,Europe,37.2,347,255,1457,725,1444,364,Bulgaria (BGR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Bulgaria,BGR,Europe,31.8,364,271,1287,778,1061,330,Bulgaria (BGR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Bulgaria,BGR,Europe,37.1,418,300,1329,692,1595,365,Bulgaria (BGR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Saint Kitts and Nevis,KNA,Other,20.9,1464,1177,512,397,638,34,Saint Kitts and Nevis (KNA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Saint Kitts and Nevis,KNA,Other,31.8,1774,1428,372,198,423,39,Saint Kitts and Nevis (KNA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Saint Kitts and Nevis,KNA,Other,25.0,1674,1364,474,318,383,35,Saint Kitts and Nevis (KNA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Saint Kitts and Nevis,KNA,Other,30.7,1858,1271,445,313,456,35,Saint Kitts and Nevis (KNA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Saint Kitts and Nevis,KNA,Other,24.8,2047,1616,505,357,586,41,Saint Kitts and Nevis (KNA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Saint Kitts and Nevis,KNA,Other,33.8,2003,1422,406,245,449,40,Saint Kitts and Nevis (KNA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Gambia,GMB,Other,39.0,1760,1291,135,62,145,227,Gambia (GMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Gambia,GMB,Other,42.6,2044,1326,145,70,157,212,Gambia (GMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Gambia,GMB,Other,39.5,1814,1279,139,67,134,252,Gambia (GMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Gambia,GMB,Other,37.3,2393,1568,140,83,165,233,Gambia (GMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Gambia,GMB,Other,42.1,1788,1228,125,56,151,246,Gambia (GMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Gambia,GMB,Other,40.1,2061,1320,135,74,138,248,Gambia (GMB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Iceland,ISL,Other,40.3,1558,741,1107,825,1356,226,Iceland (ISL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Iceland,ISL,Other,41.8,1689,898,1119,719,1079,238,Iceland (ISL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Iceland,ISL,Other,37.4,1407,770,1137,820,1142,229,Iceland (ISL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Iceland,ISL,Other,38.8,1696,976,1410,926,1595,250,Iceland (ISL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Iceland,ISL,Other,36.7,1848,1062,1468,1034,1203,223,Iceland (ISL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Iceland,ISL,Other,44.3,1788,797,1279,887,1009,256,Iceland (ISL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Afghanistan,AFG,Other,27.3,3011,2419,93,59,109,351,Afghanistan (AFG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Afghanistan,AFG,Other,26.1,2891,2328,85,56,87,306,Afghanistan (AFG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Afghanistan,AFG,Other,36.1,3214,2453,82,40,97,364,Afghanistan (AFG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Afghanistan,AFG,Other,32.7,3735,2848,101,57,100,348,Afghanistan (AFG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Afghanistan,AFG,Other,38.6,3168,2167,85,45,79,364,Afghanistan (AFG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Afghanistan,AFG,Other,32.7,4163,3227,104,57,93,322,Afghanistan (AFG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Sao Tome and Principe,STP,Other,26.2,3641,3185,100,57,107,243,Sao Tome and Principe (STP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Sao Tome and Principe,STP,Other,22.3,4654,3741,82,61,72,226,Sao Tome and Principe (STP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Sao Tome and Principe,STP,Other,30.4,3922,3292,100,52,95,251,Sao Tome and Principe (STP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Sao Tome and Principe,STP,Other,32.0,4036,3059,82,48,66,237,Sao Tome and Principe (STP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Sao Tome and Principe,STP,Other,30.4,4943,3764,99,61,76,237,Sao Tome and Principe (STP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Sao Tome and Principe,STP,Other,30.7,5002,3817,97,59,116,275,Sao Tome and Principe (STP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Mali,MLI,Other,12.6,3372,2920,444,392,459,121,Mali (MLI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Mali,MLI,Other,14.9,4484,3867,344,288,405,126,Mali (MLI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Mali,MLI,Other,17.0,4453,3332,455,423,472,147,Mali (MLI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Mali,MLI,Other,9.2,3933,3674,448,392,416,124,Mali (MLI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Mali,MLI,Other,15.1,3821,3142,437,385,394,140,Mali (MLI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Mali,MLI,Other,24.5,4362,3461,440,312,531,134,Mali (MLI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Argentina,ARG,Americas,44.8,3835,2220,345,179,309,221,Argentina (ARG) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Argentina,ARG,Americas,44.7,3794,2189,326,171,295,249,Argentina (ARG) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Argentina,ARG,Americas,44.1,4216,2562,288,144,288,238,Argentina (ARG) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Argentina,ARG,Americas,50.9,4317,2193,304,143,332,244,Argentina (ARG) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Argentina,ARG,Americas,50.2,4458,2138,317,165,301,247,Argentina (ARG) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Argentina,ARG,Americas,48.4,4625,2358,325,170,257,253,Argentina (ARG) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Kenya,KEN,Africa,29.3,4381,3125,977,684,908,114,Kenya (KEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Kenya,KEN,Africa,39.4,4960,3122,835,482,950,132,Kenya (KEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Kenya,KEN,Africa,39.3,4522,2998,1151,619,1108,137,Kenya (KEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Kenya,KEN,Africa,29.9,4601,3336,1035,695,1098,121,Kenya (KEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Kenya,KEN,Africa,35.0,4951,3150,1129,753,905,137,Kenya (KEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Kenya,KEN,Africa,39.3,5672,3699,1093,603,1306,141,Kenya (KEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Guadeloupe,GLP,Other,31.3,340,249,343,217,325,138,Guadeloupe (GLP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Guadeloupe,GLP,Other,35.9,362,259,347,191,317,131,Guadeloupe (GLP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Guadeloupe,GLP,Other,31.0,360,260,376,245,365,137,Guadeloupe (GLP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Guadeloupe,GLP,Other,38.7,378,249,314,175,290,151,Guadeloupe (GLP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Guadeloupe,GLP,Other,44.8,366,207,342,183,386,155,Guadeloupe (GLP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Guadeloupe,GLP,Other,40.2,365,225,322,185,327,168,Guadeloupe (GLP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Montenegro,MNE,Other,34.3,342,316,124,41,117,130,Montenegro (MNE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Montenegro,MNE,Other,30.4,455,418,113,48,115,142,Montenegro (MNE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Montenegro,MNE,Other,27.6,392,351,105,54,131,135,Montenegro (MNE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Montenegro,MNE,Other,27.5,438,426,102,43,83,129,Montenegro (MNE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Montenegro,MNE,Other,28.3,499,443,118,60,107,134,Montenegro (MNE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Montenegro,MNE,Other,33.1,487,428,119,49,105,132,Montenegro (MNE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Ethiopia,ETH,Africa,30.3,2977,2315,640,383,751,142,Ethiopia (ETH) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Ethiopia,ETH,Africa,28.0,2891,2364,802,482,778,138,Ethiopia (ETH) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Ethiopia,ETH,Africa,21.0,2672,2204,786,588,662,149,Ethiopia (ETH) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Ethiopia,ETH,Africa,25.8,2897,2228,863,612,902,130,Ethiopia (ETH) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Ethiopia,ETH,Africa,21.1,3693,2979,757,581,933,143,Ethiopia (ETH) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Ethiopia,ETH,Africa,25.8,3037,2452,736,487,799,133,Ethiopia (ETH) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Malawi,MWI,Other,16.1,654,510,1180,1076,1300,205,Malawi (MWI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Malawi,MWI,Other,12.9,707,562,1230,1187,943,194,Malawi (MWI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Malawi,MWI,Other,9.6,773,651,1466,1437,1370,231,Malawi (MWI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Malawi,MWI,Other,15.9,779,616,1606,1449,1455,214,Malawi (MWI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Malawi,MWI,Other,16.3,768,619,1600,1399,1878,220,Malawi (MWI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Malawi,MWI,Other,22.9,829,642,1496,1148,1440,241,Malawi (MWI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Belize,BLZ,Other,29.1,1907,1132,227,193,189,134,Belize (BLZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Belize,BLZ,Other,22.7,1855,1274,223,196,181,129,Belize (BLZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Belize,BLZ,Other,26.6,1805,1044,321,297,361,140,Belize (BLZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Belize,BLZ,Other,19.5,1893,1370,321,290,316,156,Belize (BLZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Belize,BLZ,Other,24.6,2052,1437,329,270,277,159,Belize (BLZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Belize,BLZ,Other,27.0,2365,1514,263,221,328,136,Belize (BLZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Grenada,GRD,Other,25.1,506,472,572,300,490,27,Grenada (GRD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Grenada,GRD,Other,26.6,498,488,500,217,601,26,Grenada (GRD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Grenada,GRD,Other,34.3,498,430,451,183,361,30,Grenada (GRD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Grenada,GRD,Other,25.0,612,590,468,229,476,27,Grenada (GRD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Grenada,GRD,Other,34.2,572,490,651,270,743,32,Grenada (GRD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Grenada,GRD,Other,31.6,584,521,651,279,612,33,Grenada (GRD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Madagascar,MDG,Other,33.5,1557,1015,741,504,780,69,Madagascar (MDG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Madagascar,MDG,Other,30.6,1740,1201,547,382,623,65,Madagascar (MDG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Madagascar,MDG,Other,28.7,1811,1333,611,418,473,72,Madagascar (MDG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Madagascar,MDG,Other,29.0,1674,1223,785,538,863,64,Madagascar (MDG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Madagascar,MDG,Other,35.8,1880,1145,756,515,896,74,Madagascar (MDG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Madagascar,MDG,Other,34.7,1865,1048,662,506,590,76,Madagascar (MDG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Indonesia,IDN,Asia,39.4,2854,1709,595,366,507,262,Indonesia (IDN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Indonesia,IDN,Asia,47.4,3384,1810,777,401,892,245,Indonesia (IDN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Indonesia,IDN,Asia,45.6,2934,1741,758,366,693,275,Indonesia (IDN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Indonesia,IDN,Asia,42.4,3539,2346,647,304,525,234,Indonesia (IDN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Indonesia,IDN,Asia,42.1,3182,1845,898,519,1035,244,Indonesia (IDN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Indonesia,IDN,Asia,48.0,3086,1646,948,477,1060,273,Indonesia (IDN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Serbia,SRB,Europe,17.3,2046,1841,800,591,645,220,Serbia (SRB) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Serbia,SRB,Europe,13.6,2177,1954,775,637,916,190,Serbia (SRB) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Serbia,SRB,Europe,21.4,2168,1937,664,434,694,215,Serbia (SRB) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Serbia,SRB,Europe,21.3,2496,2147,799,557,738,223,Serbia (SRB) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Serbia,SRB,Europe,26.6,2166,1902,633,353,612,206,Serbia (SRB) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Serbia,SRB,Europe,19.4,2001,1880,992,637,927,237,Serbia (SRB) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Eswatini,SWZ,Other,31.2,1950,1224,494,376,499,116,Eswatini (SWZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Eswatini,SWZ,Other,21.6,2132,1760,464,340,406,121,Eswatini (SWZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Eswatini,SWZ,Other,25.0,2307,1683,460,357,540,125,Eswatini (SWZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Eswatini,SWZ,Other,32.4,2505,1542,519,389,628,139,Eswatini (SWZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Eswatini,SWZ,Other,28.8,2222,1709,558,358,580,130,Eswatini (SWZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Eswatini,SWZ,Other,31.4,2322,1472,454,340,433,150,Eswatini (SWZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Bhutan,BTN,Other,43.3,4377,2828,1269,596,1228,47,Bhutan (BTN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Bhutan,BTN,Other,39.3,4433,3058,1472,743,1250,45,Bhutan (BTN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Bhutan,BTN,Other,43.7,4676,2869,1393,698,1697,45,Bhutan (BTN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Bhutan,BTN,Other,49.8,4522,2422,1167,538,1086,46,Bhutan (BTN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Bhutan,BTN,Other,46.1,4138,2365,1657,826,1346,53,Bhutan (BTN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Bhutan,BTN,Other,41.6,5154,3308,1732,889,1512,49,Bhutan (BTN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Western Sahara,ESH,Other,26.2,1541,995,40,34,31,99,Western Sahara (ESH) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Western Sahara,ESH,Other,24.2,1673,1098,34,30,38,98,Western Sahara (ESH) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Western Sahara,ESH,Other,29.4,1646,1042,39,31,34,94,Western Sahara (ESH) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Western Sahara,ESH,Other,32.3,2007,1310,41,29,41,92,Western Sahara (ESH) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Western Sahara,ESH,Other,27.0,1774,1093,46,40,38,97,Western Sahara (ESH) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Western Sahara,ESH,Other,17.3,1838,1293,46,45,49,108,Western Sahara (ESH) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Nauru,NRU,Other,30.5,1021,785,813,491,946,196,Nauru (NRU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Nauru,NRU,Other,29.3,1310,936,871,607,915,215,Nauru (NRU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Nauru,NRU,Other,34.5,1185,843,878,514,1085,190,Nauru (NRU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Nauru,NRU,Other,30.7,1028,773,1011,628,1022,228,Nauru (NRU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Nauru,NRU,Other,36.1,1191,823,1110,638,909,200,Nauru (NRU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Nauru,NRU,Other,35.5,1409,883,1056,705,970,223,Nauru (NRU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Ireland,IRL,Europe,36.6,3805,2186,943,666,1071,39,Ireland (IRL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Ireland,IRL,Europe,30.0,4193,2754,1006,758,1196,39,Ireland (IRL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Ireland,IRL,Europe,40.4,4489,2483,996,646,995,34,Ireland (IRL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Ireland,IRL,Europe,28.9,4040,2658,1041,807,894,41,Ireland (IRL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Ireland,IRL,Europe,34.4,4574,2348,902,749,940,38,Ireland (IRL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Ireland,IRL,Europe,38.2,3932,2166,867,606,789,42,Ireland (IRL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Lao People's Democratic Republic,LAO,Other,27.3,622,545,433,236,448,141,Lao People's Democratic Republic (LAO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Lao People's Democratic Republic,LAO,Other,39.4,632,435,574,290,484,136,Lao People's Democratic Republic (LAO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Lao People's Democratic Republic,LAO,Other,38.7,648,463,529,259,415,134,Lao People's Democratic Republic (LAO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Lao People's Democratic Republic,LAO,Other,44.6,545,350,612,273,756,125,Lao People's Democratic Republic (LAO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Lao People's Democratic Republic,LAO,Other,41.1,758,495,731,374,713,138,Lao People's Democratic Republic (LAO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Lao People's Democratic Republic,LAO,Other,40.3,815,548,678,343,642,156,Lao People's Democratic Republic (LAO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Andorra,AND,Other,38.5,1250,841,410,223,326,58,Andorra (AND) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Andorra,AND,Other,46.2,1275,669,420,233,497,56,Andorra (AND) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Andorra,AND,Other,42.6,1115,619,372,222,337,58,Andorra (AND) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Andorra,AND,Other,40.0,1465,963,455,241,412,63,Andorra (AND) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Andorra,AND,Other,34.4,1212,781,455,305,544,66,Andorra (AND) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Andorra,AND,Other,52.1,1556,753,421,199,387,67,Andorra (AND) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Nepal,NPL,Other,34.3,2581,1774,610,378,672,35,Nepal (NPL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Nepal,NPL,Other,40.7,2521,1633,706,372,579,37,Nepal (NPL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Nepal,NPL,Other,39.4,2027,1410,787,391,620,40,Nepal (NPL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Nepal,NPL,Other,34.6,2382,1622,709,440,745,42,Nepal (NPL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Nepal,NPL,Other,31.5,2591,1779,685,468,647,39,Nepal (NPL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Nepal,NPL,Other,39.9,2448,1652,827,422,988,38,Nepal (NPL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Jordan,JOR,Other,27.1,1546,1461,628,292,611,66,Jordan (JOR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Jordan,JOR,Other,26.9,1658,1491,539,283,492,66,Jordan (JOR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Jordan,JOR,Other,26.2,1402,1146,609,391,704,63,Jordan (JOR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Jordan,JOR,Other,26.2,1578,1337,763,462,593,69,Jordan (JOR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Jordan,JOR,Other,28.6,1499,1253,746,422,802,77,Jordan (JOR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Jordan,JOR,Other,32.4,1732,1431,833,411,864,69,Jordan (JOR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Austria,AUT,Europe,34.0,169,116,51,32,57,19,Austria (AUT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Austria,AUT,Europe,37.2,219,137,46,29,48,19,Austria (AUT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Austria,AUT,Europe,33.2,187,120,50,35,41,21,Austria (AUT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Austria,AUT,Europe,35.0,240,154,44,29,35,23,Austria (AUT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Austria,AUT,Europe,42.8,200,108,54,33,66,22,Austria (AUT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Austria,AUT,Europe,41.7,233,132,48,29,50,22,Austria (AUT) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Guam,GUM,Other,44.3,1940,1208,1191,567,1479,111,Guam (GUM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Guam,GUM,Other,43.6,2469,1609,1253,572,1151,110,Guam (GUM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Guam,GUM,Other,47.0,2735,1606,1800,830,2026,132,Guam (GUM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Guam,GUM,Other,55.4,2110,1101,1358,479,1435,119,Guam (GUM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Guam,GUM,Other,53.5,2857,1459,1480,604,1380,117,Guam (GUM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Guam,GUM,Other,48.6,2409,1348,1594,732,1292,121,Guam (GUM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,"Korea, Republic of",KOR,Asia,39.6,3197,1953,875,522,902,289,"Korea, Republic of (KOR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2016,"Korea, Republic of",KOR,Asia,38.0,3180,2004,1071,650,1206,323,"Korea, Republic of (KOR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2018,"Korea, Republic of",KOR,Asia,39.4,4275,2497,1231,778,985,307,"Korea, Republic of (KOR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2020,"Korea, Republic of",KOR,Asia,42.8,3829,2155,930,543,1093,323,"Korea, Republic of (KOR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2022,"Korea, Republic of",KOR,Asia,38.1,3771,2368,1209,736,1144,309,"Korea, Republic of (KOR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2024,"Korea, Republic of",KOR,Asia,38.5,4249,2702,1243,734,1030,348,"Korea, Republic of (KOR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2014,Israel,ISR,Asia,30.1,1224,687,570,495,597,128,Israel (ISR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Israel,ISR,Asia,35.3,1453,819,685,513,520,135,Israel (ISR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Israel,ISR,Asia,24.9,1386,889,581,514,498,126,Israel (ISR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Israel,ISR,Asia,26.4,1103,685,711,623,716,139,Israel (ISR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Israel,ISR,Asia,24.0,1467,871,659,635,503,151,Israel (ISR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Israel,ISR,Asia,34.0,1530,787,745,624,780,158,Israel (ISR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Switzerland,CHE,Europe,35.3,2579,1869,711,393,536,113,Switzerland (CHE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Switzerland,CHE,Europe,35.4,2351,1729,726,390,687,122,Switzerland (CHE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Switzerland,CHE,Europe,32.2,2340,1841,760,415,844,124,Switzerland (CHE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Switzerland,CHE,Europe,37.7,2326,1637,915,480,716,118,Switzerland (CHE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Switzerland,CHE,Europe,41.7,2369,1466,687,371,520,114,Switzerland (CHE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Switzerland,CHE,Europe,38.5,3027,2175,765,374,757,112,Switzerland (CHE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,El Salvador,SLV,Americas,29.0,2464,1929,402,250,395,57,El Salvador (SLV) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,El Salvador,SLV,Americas,29.4,2252,1952,290,148,282,66,El Salvador (SLV) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,El Salvador,SLV,Americas,37.3,3017,2212,395,196,461,69,El Salvador (SLV) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,El Salvador,SLV,Americas,34.0,2771,2150,310,161,360,65,El Salvador (SLV) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,El Salvador,SLV,Americas,39.1,2757,1994,414,194,454,68,El Salvador (SLV) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,El Salvador,SLV,Americas,36.9,3246,2397,411,205,313,62,El Salvador (SLV) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Ecuador,ECU,Americas,26.6,2318,1452,104,90,117,51,Ecuador (ECU) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Ecuador,ECU,Americas,27.0,2355,1564,105,85,131,54,Ecuador (ECU) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Ecuador,ECU,Americas,27.2,2315,1434,101,87,77,49,Ecuador (ECU) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Ecuador,ECU,Americas,28.1,2395,1447,120,103,116,57,Ecuador (ECU) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Ecuador,ECU,Americas,29.6,2633,1674,122,96,101,56,Ecuador (ECU) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Ecuador,ECU,Americas,27.8,2653,1590,126,110,114,54,Ecuador (ECU) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Luxembourg,LUX,Other,11.3,942,778,1006,967,1120,127,Luxembourg (LUX) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Luxembourg,LUX,Other,16.3,929,790,1161,954,1264,128,Luxembourg (LUX) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Luxembourg,LUX,Other,14.6,878,741,794,687,731,131,Luxembourg (LUX) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Luxembourg,LUX,Other,21.0,1114,907,1190,906,1395,136,Luxembourg (LUX) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Luxembourg,LUX,Other,23.9,1111,925,1151,774,1308,142,Luxembourg (LUX) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Luxembourg,LUX,Other,15.9,968,853,894,707,725,149,Luxembourg (LUX) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Belgium,BEL,Europe,53.7,1375,783,222,74,186,28,Belgium (BEL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Belgium,BEL,Europe,49.4,1138,657,270,113,223,27,Belgium (BEL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Belgium,BEL,Europe,38.6,1247,763,284,175,338,30,Belgium (BEL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Belgium,BEL,Europe,52.7,1636,817,309,136,306,29,Belgium (BEL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Belgium,BEL,Europe,53.1,1353,718,249,98,225,27,Belgium (BEL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Belgium,BEL,Europe,52.9,1645,776,262,123,270,28,Belgium (BEL) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Saint Barthélemy,BLM,Other,6.5,777,761,758,668,924,248,Saint Barthélemy (BLM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Saint Barthélemy,BLM,Other,10.9,693,626,561,492,518,236,Saint Barthélemy (BLM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Saint Barthélemy,BLM,Other,11.5,893,824,658,552,756,277,Saint Barthélemy (BLM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Saint Barthélemy,BLM,Other,6.7,729,678,667,625,793,244,Saint Barthélemy (BLM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Saint Barthélemy,BLM,Other,15.2,782,671,848,709,1039,284,Saint Barthélemy (BLM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Saint Barthélemy,BLM,Other,12.7,995,942,711,557,797,303,Saint Barthélemy (BLM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Norway,NOR,Europe,24.2,2233,1885,603,393,557,119,Norway (NOR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Norway,NOR,Europe,18.5,2360,2276,619,392,560,126,Norway (NOR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Norway,NOR,Europe,24.0,2355,2014,661,425,746,113,Norway (NOR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Norway,NOR,Europe,18.8,2185,2108,770,482,737,131,Norway (NOR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Norway,NOR,Europe,24.7,2216,2079,767,404,749,127,Norway (NOR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Norway,NOR,Europe,30.2,2294,1851,930,525,1048,137,Norway (NOR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Ukraine,UKR,Europe,27.9,1975,1352,629,482,682,127,Ukraine (UKR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Ukraine,UKR,Europe,24.0,1828,1401,481,362,404,143,Ukraine (UKR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Ukraine,UKR,Europe,21.1,2602,2055,588,464,553,150,Ukraine (UKR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Ukraine,UKR,Europe,24.2,2035,1504,755,589,852,137,Ukraine (UKR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Ukraine,UKR,Europe,19.9,2289,1846,562,446,634,156,Ukraine (UKR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Ukraine,UKR,Europe,24.7,2721,1837,697,591,611,138,Ukraine (UKR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Martinique,MTQ,Other,38.1,2361,1792,695,312,803,125,Martinique (MTQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Martinique,MTQ,Other,32.8,3268,2326,596,371,590,113,Martinique (MTQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Martinique,MTQ,Other,43.1,2973,1804,743,389,613,120,Martinique (MTQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Martinique,MTQ,Other,39.6,3590,2616,684,309,589,114,Martinique (MTQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Martinique,MTQ,Other,40.7,2774,1960,635,288,680,135,Martinique (MTQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Martinique,MTQ,Other,40.9,3249,2136,726,370,717,126,Martinique (MTQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Mongolia,MNG,Other,20.7,1628,1281,603,483,552,126,Mongolia (MNG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Mongolia,MNG,Other,15.6,1349,1071,611,553,702,129,Mongolia (MNG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Mongolia,MNG,Other,15.5,1512,1241,430,376,467,125,Mongolia (MNG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Mongolia,MNG,Other,21.0,1429,1170,621,469,577,123,Mongolia (MNG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Mongolia,MNG,Other,15.4,1650,1272,704,660,623,144,Mongolia (MNG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Mongolia,MNG,Other,26.6,1943,1280,574,474,706,145,Mongolia (MNG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,French Polynesia,PYF,Other,19.8,699,548,582,479,440,62,French Polynesia (PYF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,French Polynesia,PYF,Other,22.7,769,537,698,604,526,58,French Polynesia (PYF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,French Polynesia,PYF,Other,32.8,970,671,774,501,894,56,French Polynesia (PYF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,French Polynesia,PYF,Other,25.9,1061,720,820,670,747,63,French Polynesia (PYF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,French Polynesia,PYF,Other,32.0,848,524,572,432,705,56,French Polynesia (PYF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,French Polynesia,PYF,Other,29.2,1116,793,612,432,616,58,French Polynesia (PYF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Côte d'Ivoire,CIV,Africa,27.4,1811,1572,1169,645,950,253,Côte d'Ivoire (CIV) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Côte d'Ivoire,CIV,Africa,32.2,1390,1245,966,399,774,273,Côte d'Ivoire (CIV) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Côte d'Ivoire,CIV,Africa,33.1,1573,1356,865,375,683,277,Côte d'Ivoire (CIV) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Côte d'Ivoire,CIV,Africa,36.1,1551,1306,1092,426,1228,268,Côte d'Ivoire (CIV) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Côte d'Ivoire,CIV,Africa,28.1,2024,1923,1380,603,1278,304,Côte d'Ivoire (CIV) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Côte d'Ivoire,CIV,Africa,30.9,2035,1921,1268,484,1297,269,Côte d'Ivoire (CIV) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Nicaragua,NIC,Americas,22.0,3395,3070,94,59,91,211,Nicaragua (NIC) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Nicaragua,NIC,Americas,18.2,3608,3536,124,77,135,237,Nicaragua (NIC) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Nicaragua,NIC,Americas,24.0,4006,3620,130,76,143,248,Nicaragua (NIC) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Nicaragua,NIC,Americas,24.3,4311,3862,155,91,148,226,Nicaragua (NIC) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Nicaragua,NIC,Americas,29.6,3764,3119,107,59,122,228,Nicaragua (NIC) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Nicaragua,NIC,Americas,21.1,4018,3531,150,102,123,261,Nicaragua (NIC) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Saudi Arabia,SAU,Asia,33.5,491,387,983,505,746,325,Saudi Arabia (SAU) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Saudi Arabia,SAU,Asia,33.3,547,451,1077,511,943,289,Saudi Arabia (SAU) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Saudi Arabia,SAU,Asia,46.7,524,318,933,414,1057,299,Saudi Arabia (SAU) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Saudi Arabia,SAU,Asia,37.8,675,516,1389,622,1721,330,Saudi Arabia (SAU) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Saudi Arabia,SAU,Asia,43.2,552,340,1305,666,1389,306,Saudi Arabia (SAU) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Saudi Arabia,SAU,Asia,37.8,686,500,1365,670,1082,333,Saudi Arabia (SAU) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Belarus,BLR,Other,31.3,1448,1050,968,619,924,98,Belarus (BLR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Belarus,BLR,Other,29.6,1734,1271,913,611,1091,96,Belarus (BLR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Belarus,BLR,Other,32.9,1625,1284,936,491,873,101,Belarus (BLR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Belarus,BLR,Other,25.1,2022,1560,987,713,1065,87,Belarus (BLR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Belarus,BLR,Other,27.7,1588,1226,1173,778,1144,106,Belarus (BLR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Belarus,BLR,Other,35.4,1613,1150,1355,763,1341,101,Belarus (BLR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Congo,COG,Other,39.0,3112,1928,661,395,667,91,Congo (COG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Congo,COG,Other,35.5,2924,1982,673,407,723,100,Congo (COG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Congo,COG,Other,41.1,3342,2028,827,469,934,99,Congo (COG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Congo,COG,Other,40.2,3528,2280,785,423,792,97,Congo (COG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Congo,COG,Other,35.7,3352,2071,919,620,931,105,Congo (COG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Congo,COG,Other,37.8,4213,2663,953,581,757,115,Congo (COG) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Fiji,FJI,Oceania,19.4,1514,1086,877,802,716,99,Fiji (FJI) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Fiji,FJI,Oceania,22.4,1419,1012,740,631,818,102,Fiji (FJI) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Fiji,FJI,Oceania,19.1,1568,1142,757,687,652,90,Fiji (FJI) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Fiji,FJI,Oceania,19.1,1528,1195,796,670,788,106,Fiji (FJI) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Fiji,FJI,Oceania,20.0,1692,1269,899,774,1093,111,Fiji (FJI) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Fiji,FJI,Oceania,23.8,1651,1154,851,714,863,96,Fiji (FJI) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Guyana,GUY,Other,41.8,469,250,154,99,127,235,Guyana (GUY) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Guyana,GUY,Other,41.3,607,305,197,136,233,277,Guyana (GUY) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Guyana,GUY,Other,36.9,634,382,186,124,165,278,Guyana (GUY) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Guyana,GUY,Other,41.8,488,273,218,133,260,250,Guyana (GUY) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Guyana,GUY,Other,42.2,546,270,240,163,285,248,Guyana (GUY) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Guyana,GUY,Other,39.4,573,314,210,142,218,261,Guyana (GUY) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Montserrat,MSR,Other,31.3,3155,2210,361,242,303,163,Montserrat (MSR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Montserrat,MSR,Other,34.1,3591,2443,464,294,411,176,Montserrat (MSR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Montserrat,MSR,Other,38.3,4085,2829,434,228,503,179,Montserrat (MSR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Montserrat,MSR,Other,30.8,3233,2318,589,390,622,167,Montserrat (MSR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Montserrat,MSR,Other,30.9,3469,2550,451,287,502,179,Montserrat (MSR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Montserrat,MSR,Other,34.1,4311,3004,484,297,465,187,Montserrat (MSR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Guinea,GIN,Other,31.8,1043,979,818,301,881,168,Guinea (GIN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Guinea,GIN,Other,20.2,1124,1062,732,452,789,176,Guinea (GIN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Guinea,GIN,Other,28.9,1222,998,645,375,788,170,Guinea (GIN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Guinea,GIN,Other,24.7,1077,1003,816,436,963,173,Guinea (GIN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Guinea,GIN,Other,28.9,1394,1143,1002,578,888,180,Guinea (GIN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Guinea,GIN,Other,32.3,1515,1264,760,368,892,188,Guinea (GIN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Slovakia,SVK,Europe,44.4,1137,663,593,310,650,149,Slovakia (SVK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Slovakia,SVK,Europe,45.2,1224,742,644,307,494,154,Slovakia (SVK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Slovakia,SVK,Europe,50.6,1453,690,706,366,674,146,Slovakia (SVK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Slovakia,SVK,Europe,50.5,1273,616,886,451,690,170,Slovakia (SVK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Slovakia,SVK,Europe,53.1,1596,824,819,336,783,161,Slovakia (SVK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Slovakia,SVK,Europe,48.0,1623,967,783,334,717,150,Slovakia (SVK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Czechia,CZE,Europe,26.7,1357,797,278,253,332,247,Czechia (CZE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Czechia,CZE,Europe,28.0,1407,831,306,269,358,295,Czechia (CZE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Czechia,CZE,Europe,30.7,1487,832,257,220,317,300,Czechia (CZE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Czechia,CZE,Europe,33.3,1344,853,270,191,309,286,Czechia (CZE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Czechia,CZE,Europe,32.3,1482,932,328,241,304,273,Czechia (CZE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Czechia,CZE,Europe,33.8,1794,1007,325,255,268,270,Czechia (CZE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Australia,AUS,Oceania,34.6,2827,2124,686,367,812,48,Australia (AUS) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Australia,AUS,Oceania,37.5,2957,2077,732,388,637,53,Australia (AUS) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Australia,AUS,Oceania,38.1,2978,2237,663,303,540,47,Australia (AUS) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Australia,AUS,Oceania,37.4,3229,2424,594,281,479,50,Australia (AUS) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Australia,AUS,Oceania,34.8,3362,2585,798,407,773,50,Australia (AUS) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Australia,AUS,Oceania,35.9,3310,2470,872,446,794,51,Australia (AUS) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Saint Lucia,LCA,Other,13.2,663,604,76,62,77,17,Saint Lucia (LCA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Saint Lucia,LCA,Other,11.3,650,576,72,64,64,17,Saint Lucia (LCA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Saint Lucia,LCA,Other,22.4,687,509,61,50,68,19,Saint Lucia (LCA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Saint Lucia,LCA,Other,24.7,804,635,79,56,93,19,Saint Lucia (LCA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Saint Lucia,LCA,Other,23.5,779,607,75,56,74,18,Saint Lucia (LCA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Saint Lucia,LCA,Other,19.9,675,524,77,64,74,19,Saint Lucia (LCA) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Honduras,HND,Americas,27.7,262,220,807,469,864,257,Honduras (HND) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Honduras,HND,Americas,21.6,222,191,884,610,1031,256,Honduras (HND) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Honduras,HND,Americas,34.7,242,172,655,382,574,258,Honduras (HND) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Honduras,HND,Americas,27.8,270,216,765,479,707,265,Honduras (HND) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Honduras,HND,Americas,32.7,282,190,915,614,1022,278,Honduras (HND) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Honduras,HND,Americas,34.9,230,179,1090,539,1299,314,Honduras (HND) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Qatar,QAT,Asia,16.0,2578,2042,88,79,105,29,Qatar (QAT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Qatar,QAT,Asia,23.8,2387,1572,81,72,74,31,Qatar (QAT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Qatar,QAT,Asia,22.6,2355,1511,108,101,128,34,Qatar (QAT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Qatar,QAT,Asia,38.2,2205,1219,99,69,108,32,Qatar (QAT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Qatar,QAT,Asia,34.7,2708,1468,85,67,66,31,Qatar (QAT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Qatar,QAT,Asia,38.2,2530,1332,104,76,91,34,Qatar (QAT) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,South Sudan,SSD,Other,35.7,1222,889,76,41,71,138,South Sudan (SSD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,South Sudan,SSD,Other,42.9,1624,954,107,59,107,134,South Sudan (SSD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,South Sudan,SSD,Other,45.6,1685,1036,105,48,125,132,South Sudan (SSD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,South Sudan,SSD,Other,54.7,1783,1007,123,39,149,143,South Sudan (SSD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,South Sudan,SSD,Other,46.5,1730,1056,104,46,109,140,South Sudan (SSD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,South Sudan,SSD,Other,50.4,1651,867,111,51,127,134,South Sudan (SSD) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Brunei Darussalam,BRN,Other,40.0,863,483,478,310,492,78,Brunei Darussalam (BRN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Brunei Darussalam,BRN,Other,33.1,820,533,463,321,450,82,Brunei Darussalam (BRN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Brunei Darussalam,BRN,Other,34.7,837,486,444,329,360,83,Brunei Darussalam (BRN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Brunei Darussalam,BRN,Other,40.5,865,426,520,374,479,78,Brunei Darussalam (BRN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Brunei Darussalam,BRN,Other,36.2,837,475,590,427,574,83,Brunei Darussalam (BRN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Brunei Darussalam,BRN,Other,39.9,956,469,616,454,527,87,Brunei Darussalam (BRN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Greenland,GRL,Other,30.0,2362,1907,834,475,1035,169,Greenland (GRL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Greenland,GRL,Other,33.7,2241,1757,570,294,613,190,Greenland (GRL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Greenland,GRL,Other,30.2,2345,1841,770,456,815,198,Greenland (GRL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Greenland,GRL,Other,30.3,2223,1739,852,505,1056,200,Greenland (GRL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Greenland,GRL,Other,29.6,2755,2266,816,457,686,185,Greenland (GRL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Greenland,GRL,Other,35.1,2742,2107,939,472,1011,189,Greenland (GRL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Japan,JPN,Asia,18.5,3396,3038,425,305,368,146,Japan (JPN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Japan,JPN,Asia,19.7,3023,2541,596,451,495,153,Japan (JPN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Japan,JPN,Asia,28.1,2852,2134,532,363,420,150,Japan (JPN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Japan,JPN,Asia,32.6,3090,2107,637,423,538,146,Japan (JPN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Japan,JPN,Asia,25.5,3443,2866,491,313,548,144,Japan (JPN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Japan,JPN,Asia,27.4,3395,2708,599,382,716,139,Japan (JPN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,China,CHN,Asia,20.0,320,271,229,170,275,165,China (CHN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,China,CHN,Asia,11.4,302,293,202,158,219,153,China (CHN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,China,CHN,Asia,19.6,253,212,256,195,289,159,China (CHN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,China,CHN,Asia,17.5,295,262,227,170,254,166,China (CHN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,China,CHN,Asia,20.4,294,244,224,169,262,172,China (CHN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,China,CHN,Asia,19.1,357,302,291,222,335,178,China (CHN) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Macao,MAC,Other,21.6,1765,1548,581,389,456,75,Macao (MAC) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Macao,MAC,Other,26.9,1794,1475,430,266,478,80,Macao (MAC) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Macao,MAC,Other,20.6,2187,1967,541,360,487,91,Macao (MAC) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Macao,MAC,Other,29.3,2106,1818,681,352,757,84,Macao (MAC) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Macao,MAC,Other,16.2,2522,2472,644,428,698,88,Macao (MAC) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Macao,MAC,Other,25.9,1928,1732,673,369,820,91,Macao (MAC) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Monaco,MCO,Other,32.8,1695,1087,534,379,621,101,Monaco (MCO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Monaco,MCO,Other,27.3,1712,1282,514,360,395,92,Monaco (MCO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Monaco,MCO,Other,28.2,2342,1626,666,497,730,106,Monaco (MCO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Monaco,MCO,Other,39.3,2417,1441,581,360,463,99,Monaco (MCO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Monaco,MCO,Other,31.7,2361,1631,647,436,664,112,Monaco (MCO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Monaco,MCO,Other,32.4,2333,1595,648,432,507,118,Monaco (MCO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Vanuatu,VUT,Other,27.9,1076,888,811,482,727,227,Vanuatu (VUT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Vanuatu,VUT,Other,21.1,1120,1066,1146,675,1109,247,Vanuatu (VUT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Vanuatu,VUT,Other,24.8,1254,1122,897,518,735,252,Vanuatu (VUT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Vanuatu,VUT,Other,25.2,1062,881,1088,706,1269,246,Vanuatu (VUT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Vanuatu,VUT,Other,24.2,1512,1340,1313,788,1629,267,Vanuatu (VUT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Vanuatu,VUT,Other,33.0,1276,968,1283,720,1202,231,Vanuatu (VUT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Bahrain,BHR,Other,28.6,613,471,580,376,468,49,Bahrain (BHR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Bahrain,BHR,Other,27.1,512,414,775,489,929,43,Bahrain (BHR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Bahrain,BHR,Other,27.8,603,491,644,392,621,44,Bahrain (BHR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Bahrain,BHR,Other,32.1,695,466,670,462,664,49,Bahrain (BHR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Bahrain,BHR,Other,29.7,611,478,845,513,958,47,Bahrain (BHR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Bahrain,BHR,Other,29.7,742,542,715,478,709,54,Bahrain (BHR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Sudan,SDN,Other,18.8,1779,1606,57,40,48,215,Sudan (SDN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Sudan,SDN,Other,22.6,1864,1608,60,40,47,230,Sudan (SDN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Sudan,SDN,Other,15.9,2478,2281,70,52,74,212,Sudan (SDN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Sudan,SDN,Other,20.2,2132,1859,96,68,79,234,Sudan (SDN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Sudan,SDN,Other,19.0,2337,2273,98,60,96,236,Sudan (SDN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Sudan,SDN,Other,20.7,2529,2275,95,63,109,229,Sudan (SDN) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Turkey,TUR,Asia,30.0,2909,2493,818,416,797,108,Turkey (TUR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Turkey,TUR,Asia,25.5,2703,2403,866,492,868,98,Turkey (TUR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Turkey,TUR,Asia,26.1,2806,2525,943,511,1148,108,Turkey (TUR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Turkey,TUR,Asia,29.9,3253,2737,810,428,740,108,Turkey (TUR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Turkey,TUR,Asia,31.8,2686,2313,839,389,912,111,Turkey (TUR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Turkey,TUR,Asia,25.5,3447,3210,893,463,708,116,Turkey (TUR) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,South Africa,ZAF,Africa,24.5,1043,873,281,184,217,125,South Africa (ZAF) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,South Africa,ZAF,Africa,30.0,1144,875,385,239,477,121,South Africa (ZAF) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,South Africa,ZAF,Africa,27.4,1268,993,309,203,320,124,South Africa (ZAF) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,South Africa,ZAF,Africa,30.2,1383,1043,432,272,388,137,South Africa (ZAF) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,South Africa,ZAF,Africa,28.2,1368,1016,324,223,277,125,South Africa (ZAF) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,South Africa,ZAF,Africa,33.4,1367,1034,389,216,296,138,South Africa (ZAF) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Lithuania,LTU,Other,33.9,1058,600,165,128,204,40,Lithuania (LTU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Lithuania,LTU,Other,35.7,1187,714,144,100,164,40,Lithuania (LTU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Lithuania,LTU,Other,28.7,1296,767,173,149,171,48,Lithuania (LTU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Lithuania,LTU,Other,33.5,1160,536,163,149,143,49,Lithuania (LTU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Lithuania,LTU,Other,33.7,1115,684,163,118,146,44,Lithuania (LTU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Lithuania,LTU,Other,37.3,1474,726,206,163,176,50,Lithuania (LTU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Somalia,SOM,Other,54.2,925,525,541,175,463,77,Somalia (SOM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Somalia,SOM,Other,46.5,934,530,619,306,551,67,Somalia (SOM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Somalia,SOM,Other,49.6,929,456,707,367,720,83,Somalia (SOM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Somalia,SOM,Other,49.6,957,512,716,334,818,75,Somalia (SOM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Somalia,SOM,Other,50.5,888,430,705,359,603,76,Somalia (SOM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Somalia,SOM,Other,51.6,1162,536,788,403,872,86,Somalia (SOM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,New Caledonia,NCL,Other,27.2,2964,2304,1039,693,977,154,New Caledonia (NCL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,New Caledonia,NCL,Other,30.3,2326,1653,873,593,655,176,New Caledonia (NCL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,New Caledonia,NCL,Other,16.6,2730,2402,1001,779,889,179,New Caledonia (NCL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,New Caledonia,NCL,Other,30.3,3044,2098,1089,770,922,172,New Caledonia (NCL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,New Caledonia,NCL,Other,37.3,3197,1879,1248,843,1051,177,New Caledonia (NCL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,New Caledonia,NCL,Other,31.3,2930,1950,1178,839,1022,191,New Caledonia (NCL) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Namibia,NAM,Other,17.5,2346,1826,643,567,612,150,Namibia (NAM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Namibia,NAM,Other,25.9,2405,1700,556,435,453,139,Namibia (NAM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Namibia,NAM,Other,24.1,2475,1776,491,398,585,135,Namibia (NAM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Namibia,NAM,Other,25.6,2446,1816,537,401,614,146,Namibia (NAM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Namibia,NAM,Other,23.6,3405,2399,694,581,847,144,Namibia (NAM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Namibia,NAM,Other,28.4,3393,2114,693,575,652,163,Namibia (NAM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Denmark,DNK,Europe,33.9,551,435,619,312,625,35,Denmark (DNK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Denmark,DNK,Europe,36.4,540,414,520,248,636,36,Denmark (DNK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Denmark,DNK,Europe,36.4,552,418,796,389,860,36,Denmark (DNK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Denmark,DNK,Europe,37.0,634,437,616,343,521,40,Denmark (DNK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Denmark,DNK,Europe,33.8,587,460,591,303,734,39,Denmark (DNK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Denmark,DNK,Europe,47.9,778,458,737,323,641,36,Denmark (DNK) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Tunisia,TUN,Africa,36.0,2490,1912,769,372,854,173,Tunisia (TUN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Tunisia,TUN,Africa,45.8,2315,1605,592,211,481,173,Tunisia (TUN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Tunisia,TUN,Africa,41.2,2602,1892,825,344,878,159,Tunisia (TUN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Tunisia,TUN,Africa,40.0,2267,1634,713,323,600,160,Tunisia (TUN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Tunisia,TUN,Africa,41.9,2888,2091,740,300,891,187,Tunisia (TUN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Tunisia,TUN,Africa,35.5,2370,1809,759,380,934,163,Tunisia (TUN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Syrian Arab Republic,SYR,Other,35.6,420,213,622,505,671,57,Syrian Arab Republic (SYR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Syrian Arab Republic,SYR,Other,28.2,563,327,799,707,880,57,Syrian Arab Republic (SYR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Syrian Arab Republic,SYR,Other,29.1,526,286,750,683,588,52,Syrian Arab Republic (SYR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Syrian Arab Republic,SYR,Other,35.7,609,317,855,678,953,61,Syrian Arab Republic (SYR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Syrian Arab Republic,SYR,Other,30.6,488,288,774,636,753,54,Syrian Arab Republic (SYR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Syrian Arab Republic,SYR,Other,34.0,617,314,699,591,771,62,Syrian Arab Republic (SYR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Uzbekistan,UZB,Other,15.0,845,668,243,224,204,131,Uzbekistan (UZB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Uzbekistan,UZB,Other,20.5,756,544,286,254,316,153,Uzbekistan (UZB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Uzbekistan,UZB,Other,25.1,853,562,275,236,300,149,Uzbekistan (UZB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Uzbekistan,UZB,Other,20.8,1065,789,296,253,315,140,Uzbekistan (UZB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Uzbekistan,UZB,Other,27.9,961,648,319,248,316,148,Uzbekistan (UZB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Uzbekistan,UZB,Other,18.6,1074,747,273,262,262,163,Uzbekistan (UZB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Kyrgyzstan,KGZ,Other,11.5,1094,958,699,627,679,88,Kyrgyzstan (KGZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Kyrgyzstan,KGZ,Other,21.7,974,824,689,487,827,89,Kyrgyzstan (KGZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Kyrgyzstan,KGZ,Other,12.5,1137,974,743,666,646,77,Kyrgyzstan (KGZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Kyrgyzstan,KGZ,Other,12.8,967,865,699,591,808,83,Kyrgyzstan (KGZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Kyrgyzstan,KGZ,Other,24.7,970,696,880,701,721,95,Kyrgyzstan (KGZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Kyrgyzstan,KGZ,Other,22.0,1040,854,850,620,682,89,Kyrgyzstan (KGZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Senegal,SEN,Africa,22.6,2014,1586,352,267,278,78,Senegal (SEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Senegal,SEN,Africa,19.8,2251,1771,433,355,509,75,Senegal (SEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Senegal,SEN,Africa,13.7,1993,1556,508,490,510,71,Senegal (SEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Senegal,SEN,Africa,15.4,2810,2290,457,404,553,76,Senegal (SEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Senegal,SEN,Africa,12.7,2273,1805,511,495,552,79,Senegal (SEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Senegal,SEN,Africa,21.4,2846,2067,427,367,340,77,Senegal (SEN) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Comoros,COM,Other,30.7,356,317,684,309,848,20,Comoros (COM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Comoros,COM,Other,33.0,369,284,749,411,891,20,Comoros (COM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Comoros,COM,Other,31.9,509,407,784,420,888,19,Comoros (COM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Comoros,COM,Other,46.3,460,311,939,345,919,19,Comoros (COM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Comoros,COM,Other,37.3,417,323,1127,504,1053,19,Comoros (COM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Comoros,COM,Other,38.0,481,362,893,408,1079,21,Comoros (COM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Slovenia,SVN,Europe,43.3,258,142,837,491,943,346,Slovenia (SVN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Slovenia,SVN,Europe,31.0,247,139,855,722,948,318,Slovenia (SVN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Slovenia,SVN,Europe,41.8,213,103,857,601,652,310,Slovenia (SVN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Slovenia,SVN,Europe,43.8,235,118,1006,638,1092,358,Slovenia (SVN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Slovenia,SVN,Europe,41.6,294,153,894,592,1044,379,Slovenia (SVN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Slovenia,SVN,Europe,46.9,241,97,1224,843,1443,341,Slovenia (SVN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Sweden,SWE,Europe,25.6,2267,1833,1260,838,1574,319,Sweden (SWE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Sweden,SWE,Europe,26.4,2290,1658,1165,875,1138,336,Sweden (SWE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Sweden,SWE,Europe,29.5,2273,1697,1147,751,866,336,Sweden (SWE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Sweden,SWE,Europe,28.5,2515,1694,1216,931,1506,339,Sweden (SWE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Sweden,SWE,Europe,32.4,2397,1682,1125,724,998,345,Sweden (SWE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Sweden,SWE,Europe,30.8,2595,1820,1423,968,1361,337,Sweden (SWE) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,American Samoa,ASM,Other,7.5,1995,1877,1163,1054,910,154,American Samoa (ASM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,American Samoa,ASM,Other,25.1,2067,1578,956,700,876,149,American Samoa (ASM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,American Samoa,ASM,Other,13.4,2220,1895,1212,1067,1444,151,American Samoa (ASM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,American Samoa,ASM,Other,16.2,2170,1854,1021,836,1239,159,American Samoa (ASM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,American Samoa,ASM,Other,18.6,2087,1632,1055,899,1044,143,American Samoa (ASM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,American Samoa,ASM,Other,26.0,2602,1832,1167,915,887,156,American Samoa (ASM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Timor-Leste,TLS,Other,14.0,3831,3537,1293,1012,1586,145,Timor-Leste (TLS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Timor-Leste,TLS,Other,21.2,3874,3131,1247,952,1504,168,Timor-Leste (TLS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Timor-Leste,TLS,Other,18.4,3640,3029,1148,914,1384,156,Timor-Leste (TLS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Timor-Leste,TLS,Other,17.6,3618,3187,1244,938,941,154,Timor-Leste (TLS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Timor-Leste,TLS,Other,20.4,4205,3483,1599,1208,1762,167,Timor-Leste (TLS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Timor-Leste,TLS,Other,22.0,4663,3506,1687,1372,1576,176,Timor-Leste (TLS) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Guinea-Bissau,GNB,Other,20.1,3133,2755,999,701,813,124,Guinea-Bissau (GNB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Guinea-Bissau,GNB,Other,11.5,3071,2778,1343,1157,1348,129,Guinea-Bissau (GNB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Guinea-Bissau,GNB,Other,20.4,3363,2745,1320,1017,1200,129,Guinea-Bissau (GNB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Guinea-Bissau,GNB,Other,11.9,2885,2796,1058,819,1233,136,Guinea-Bissau (GNB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Guinea-Bissau,GNB,Other,13.2,3140,2807,1100,919,1208,144,Guinea-Bissau (GNB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Guinea-Bissau,GNB,Other,16.2,3327,2886,1291,1035,1078,140,Guinea-Bissau (GNB) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Mexico,MEX,Americas,45.1,266,166,416,190,364,42,Mexico (MEX) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Mexico,MEX,Americas,47.0,271,163,486,215,568,46,Mexico (MEX) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Mexico,MEX,Americas,47.4,224,115,477,258,420,43,Mexico (MEX) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Mexico,MEX,Americas,51.0,312,169,501,214,445,49,Mexico (MEX) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Mexico,MEX,Americas,51.5,254,130,415,188,332,41,Mexico (MEX) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Mexico,MEX,Americas,44.7,294,185,530,244,500,44,Mexico (MEX) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Myanmar,MMR,Other,29.7,3386,2416,1028,709,885,259,Myanmar (MMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Myanmar,MMR,Other,34.3,3611,2404,796,514,966,270,Myanmar (MMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Myanmar,MMR,Other,34.3,3009,1951,1077,719,902,241,Myanmar (MMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Myanmar,MMR,Other,34.4,3455,2227,1158,776,1054,274,Myanmar (MMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Myanmar,MMR,Other,36.9,3839,2328,1088,719,1039,286,Myanmar (MMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Myanmar,MMR,Other,39.1,3902,2310,910,573,1098,275,Myanmar (MMR) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,United Kingdom,GBR,Europe,29.9,814,580,303,208,350,61,United Kingdom (GBR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,United Kingdom,GBR,Europe,33.8,874,582,319,210,337,56,United Kingdom (GBR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,United Kingdom,GBR,Europe,39.6,815,460,297,194,310,57,United Kingdom (GBR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,United Kingdom,GBR,Europe,39.3,1052,610,247,158,282,65,United Kingdom (GBR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,United Kingdom,GBR,Europe,35.7,1069,678,291,190,280,62,United Kingdom (GBR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,United Kingdom,GBR,Europe,36.1,1025,631,297,198,322,62,United Kingdom (GBR) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Malaysia,MYS,Asia,39.3,1563,1048,370,196,407,194,Malaysia (MYS) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Malaysia,MYS,Asia,45.2,1542,1029,346,139,313,202,Malaysia (MYS) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Malaysia,MYS,Asia,47.1,1683,1062,450,182,557,198,Malaysia (MYS) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Malaysia,MYS,Asia,48.1,1790,1079,439,183,501,201,Malaysia (MYS) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Malaysia,MYS,Asia,46.0,1708,1025,427,199,421,205,Malaysia (MYS) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Malaysia,MYS,Asia,42.6,1759,1180,397,181,404,229,Malaysia (MYS) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Tuvalu,TUV,Other,34.9,4501,2810,873,596,785,226,Tuvalu (TUV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Tuvalu,TUV,Other,34.5,3879,2251,870,650,919,255,Tuvalu (TUV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Tuvalu,TUV,Other,42.4,4197,2413,1048,604,927,231,Tuvalu (TUV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Tuvalu,TUV,Other,33.4,4771,3089,835,575,931,236,Tuvalu (TUV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Tuvalu,TUV,Other,39.4,5172,2723,873,614,1071,269,Tuvalu (TUV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Tuvalu,TUV,Other,36.3,5905,3455,1181,827,1310,265,Tuvalu (TUV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Egypt,EGY,Africa,34.7,3108,1625,546,443,508,258,Egypt (EGY) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Egypt,EGY,Africa,45.5,3447,1641,523,329,508,257,Egypt (EGY) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Egypt,EGY,Africa,39.2,3602,1858,587,423,528,261,Egypt (EGY) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Egypt,EGY,Africa,33.9,3823,2230,635,480,520,270,Egypt (EGY) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Egypt,EGY,Africa,38.0,4146,2246,682,488,800,292,Egypt (EGY) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Egypt,EGY,Africa,40.5,4293,2400,688,440,761,261,Egypt (EGY) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Turkmenistan,TKM,Other,9.8,1869,1689,892,802,993,296,Turkmenistan (TKM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Turkmenistan,TKM,Other,23.0,2350,1801,898,696,1015,257,Turkmenistan (TKM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Turkmenistan,TKM,Other,16.2,2718,2237,1304,1117,1229,280,Turkmenistan (TKM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Turkmenistan,TKM,Other,24.9,2455,1774,1114,875,1184,261,Turkmenistan (TKM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Turkmenistan,TKM,Other,24.4,1972,1456,939,730,1039,315,Turkmenistan (TKM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Turkmenistan,TKM,Other,17.8,2407,1897,1140,984,998,307,Turkmenistan (TKM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Saint Pierre and Miquelon,SPM,Other,6.7,937,872,437,409,435,15,Saint Pierre and Miquelon (SPM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Saint Pierre and Miquelon,SPM,Other,12.7,1087,1013,463,371,485,18,Saint Pierre and Miquelon (SPM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Saint Pierre and Miquelon,SPM,Other,7.9,842,825,520,441,625,16,Saint Pierre and Miquelon (SPM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Saint Pierre and Miquelon,SPM,Other,14.9,1197,1076,554,439,460,18,Saint Pierre and Miquelon (SPM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Saint Pierre and Miquelon,SPM,Other,12.0,967,816,519,480,565,16,Saint Pierre and Miquelon (SPM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Saint Pierre and Miquelon,SPM,Other,20.0,1234,1116,550,370,451,18,Saint Pierre and Miquelon (SPM) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Cyprus,CYP,Other,19.2,1350,1165,1334,987,1597,279,Cyprus (CYP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Cyprus,CYP,Other,16.4,1572,1283,1167,1004,1174,317,Cyprus (CYP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Cyprus,CYP,Other,23.9,1347,1030,1005,761,1213,287,Cyprus (CYP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Cyprus,CYP,Other,26.0,1629,1136,1396,1106,1451,305,Cyprus (CYP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Cyprus,CYP,Other,21.2,1873,1464,1256,1000,1201,294,Cyprus (CYP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Cyprus,CYP,Other,27.0,1825,1357,1270,905,972,308,Cyprus (CYP) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Iraq,IRQ,Other,36.5,696,348,980,784,981,150,Iraq (IRQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Iraq,IRQ,Other,36.3,716,367,947,747,946,142,Iraq (IRQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Iraq,IRQ,Other,36.0,926,444,1040,870,1126,145,Iraq (IRQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Iraq,IRQ,Other,32.1,834,433,1034,903,1136,169,Iraq (IRQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Iraq,IRQ,Other,42.8,950,424,1091,791,1051,153,Iraq (IRQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Iraq,IRQ,Other,33.4,880,458,1255,1058,1485,177,Iraq (IRQ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Cuba,CUB,Americas,27.2,2249,2047,285,144,219,65,Cuba (CUB) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Cuba,CUB,Americas,28.4,2730,2375,216,114,233,60,Cuba (CUB) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Cuba,CUB,Americas,40.8,2418,1791,281,115,314,60,Cuba (CUB) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Cuba,CUB,Americas,28.8,2513,2140,249,135,243,62,Cuba (CUB) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Cuba,CUB,Americas,38.9,3192,2513,338,134,301,71,Cuba (CUB) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Cuba,CUB,Americas,40.0,2905,2217,270,108,286,72,Cuba (CUB) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Pakistan,PAK,Asia,33.4,3852,2138,121,97,97,282,Pakistan (PAK) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Pakistan,PAK,Asia,41.2,4004,1945,122,87,149,334,Pakistan (PAK) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Pakistan,PAK,Asia,35.2,4461,2440,118,91,90,306,Pakistan (PAK) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Pakistan,PAK,Asia,41.1,4455,2448,149,95,148,340,Pakistan (PAK) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Pakistan,PAK,Asia,35.6,4371,2074,135,115,136,336,Pakistan (PAK) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Pakistan,PAK,Asia,35.6,4862,2397,146,121,154,365,Pakistan (PAK) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Papua New Guinea,PNG,Oceania,27.3,1572,1106,614,464,716,87,Papua New Guinea (PNG) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Papua New Guinea,PNG,Oceania,18.5,1417,1272,477,341,533,101,Papua New Guinea (PNG) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Papua New Guinea,PNG,Oceania,13.7,1763,1569,585,486,531,101,Papua New Guinea (PNG) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Papua New Guinea,PNG,Oceania,29.9,1802,1406,580,351,525,101,Papua New Guinea (PNG) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Papua New Guinea,PNG,Oceania,12.7,1922,1700,550,473,530,95,Papua New Guinea (PNG) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Papua New Guinea,PNG,Oceania,22.4,1846,1677,580,356,540,106,Papua New Guinea (PNG) - Oceania. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Liechtenstein,LIE,Other,13.5,1218,1146,338,261,357,35,Liechtenstein (LIE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Liechtenstein,LIE,Other,9.9,1345,1318,383,308,316,32,Liechtenstein (LIE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Liechtenstein,LIE,Other,21.6,1141,943,296,217,226,32,Liechtenstein (LIE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Liechtenstein,LIE,Other,20.3,1584,1405,416,286,323,36,Liechtenstein (LIE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Liechtenstein,LIE,Other,21.6,1528,1326,424,289,383,38,Liechtenstein (LIE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Liechtenstein,LIE,Other,13.8,1561,1449,357,279,329,33,Liechtenstein (LIE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Togo,TGO,Other,39.3,2215,1518,274,140,206,150,Togo (TGO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Togo,TGO,Other,36.1,2602,1830,318,178,325,172,Togo (TGO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Togo,TGO,Other,40.3,2837,1997,244,114,231,164,Togo (TGO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Togo,TGO,Other,42.4,2915,2045,312,132,273,152,Togo (TGO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Togo,TGO,Other,37.6,3140,2132,293,163,324,161,Togo (TGO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Togo,TGO,Other,37.9,3683,2672,343,169,383,176,Togo (TGO) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Morocco,MAR,Africa,48.0,3607,2412,59,20,49,288,Morocco (MAR) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Morocco,MAR,Africa,43.5,3918,2697,75,31,78,324,Morocco (MAR) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Morocco,MAR,Africa,32.4,3816,2949,88,49,107,328,Morocco (MAR) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Morocco,MAR,Africa,43.6,4735,2866,70,36,87,294,Morocco (MAR) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Morocco,MAR,Africa,38.4,4788,3116,94,54,80,329,Morocco (MAR) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Morocco,MAR,Africa,34.9,4885,3186,100,65,102,335,Morocco (MAR) - Africa. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Paraguay,PRY,Americas,46.6,3472,1990,331,161,255,237,Paraguay (PRY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Paraguay,PRY,Americas,43.3,3157,1734,318,187,326,206,Paraguay (PRY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Paraguay,PRY,Americas,42.7,2906,1829,404,204,493,223,Paraguay (PRY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Paraguay,PRY,Americas,44.9,3295,1885,437,230,408,215,Paraguay (PRY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Paraguay,PRY,Americas,52.0,3720,1740,378,187,298,257,Paraguay (PRY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Paraguay,PRY,Americas,48.6,3776,1781,457,259,490,253,Paraguay (PRY) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Finland,FIN,Europe,12.5,2035,1994,690,515,813,193,Finland (FIN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Finland,FIN,Europe,23.3,1887,1638,688,442,713,216,Finland (FIN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Finland,FIN,Europe,19.6,1846,1524,911,708,992,185,Finland (FIN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Finland,FIN,Europe,9.7,2234,1925,638,608,628,229,Finland (FIN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Finland,FIN,Europe,12.1,2206,1866,694,638,538,206,Finland (FIN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Finland,FIN,Europe,11.1,2020,1747,685,629,775,218,Finland (FIN) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Holy See (Vatican City State),VAT,Other,45.0,2769,1634,642,321,532,53,Holy See (Vatican City State) (VAT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Holy See (Vatican City State),VAT,Other,42.9,3439,2344,805,350,901,65,Holy See (Vatican City State) (VAT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Holy See (Vatican City State),VAT,Other,41.1,3389,2449,875,373,918,58,Holy See (Vatican City State) (VAT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Holy See (Vatican City State),VAT,Other,41.5,3461,2506,734,305,813,67,Holy See (Vatican City State) (VAT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Holy See (Vatican City State),VAT,Other,42.7,3915,2727,906,382,950,62,Holy See (Vatican City State) (VAT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Holy See (Vatican City State),VAT,Other,40.0,3046,2184,985,450,853,68,Holy See (Vatican City State) (VAT) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Wallis and Futuna,WLF,Other,33.1,879,629,468,286,584,131,Wallis and Futuna (WLF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Wallis and Futuna,WLF,Other,36.3,825,488,438,303,348,136,Wallis and Futuna (WLF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Wallis and Futuna,WLF,Other,30.4,1128,690,595,476,638,133,Wallis and Futuna (WLF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Wallis and Futuna,WLF,Other,38.6,962,547,447,299,474,125,Wallis and Futuna (WLF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Wallis and Futuna,WLF,Other,36.3,958,609,591,378,663,130,Wallis and Futuna (WLF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Wallis and Futuna,WLF,Other,41.2,1151,642,524,327,446,126,Wallis and Futuna (WLF) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Burundi,BDI,Other,29.5,2031,1696,117,64,115,239,Burundi (BDI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Burundi,BDI,Other,30.1,2130,1715,116,66,129,243,Burundi (BDI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Burundi,BDI,Other,26.9,1980,1686,120,70,116,270,Burundi (BDI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Burundi,BDI,Other,31.2,2061,1729,143,72,171,238,Burundi (BDI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Burundi,BDI,Other,28.6,1936,1536,162,100,129,253,Burundi (BDI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Burundi,BDI,Other,23.4,2450,2276,189,107,201,260,Burundi (BDI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Zimbabwe,ZWE,Other,36.6,751,482,375,234,334,110,Zimbabwe (ZWE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Zimbabwe,ZWE,Other,36.7,810,574,423,229,481,129,Zimbabwe (ZWE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Zimbabwe,ZWE,Other,28.6,1023,747,441,306,450,116,Zimbabwe (ZWE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Zimbabwe,ZWE,Other,32.7,1081,856,486,256,473,128,Zimbabwe (ZWE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Zimbabwe,ZWE,Other,38.6,1025,767,486,219,407,119,Zimbabwe (ZWE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Zimbabwe,ZWE,Other,38.1,957,665,567,299,496,136,Zimbabwe (ZWE) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Cabo Verde,CPV,Other,41.8,1113,714,434,221,529,51,Cabo Verde (CPV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Cabo Verde,CPV,Other,43.8,1220,816,327,141,387,54,Cabo Verde (CPV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Cabo Verde,CPV,Other,41.0,1231,816,358,179,441,52,Cabo Verde (CPV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Cabo Verde,CPV,Other,39.8,1185,820,471,232,432,57,Cabo Verde (CPV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Cabo Verde,CPV,Other,35.9,1369,932,498,295,393,57,Cabo Verde (CPV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Cabo Verde,CPV,Other,35.3,1460,1085,467,247,396,54,Cabo Verde (CPV) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Niue,NIU,Other,53.4,2446,1112,100,48,113,212,Niue (NIU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Niue,NIU,Other,43.5,2792,1711,85,43,76,192,Niue (NIU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Niue,NIU,Other,45.2,2878,1479,73,43,86,203,Niue (NIU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Niue,NIU,Other,47.8,2952,1670,94,44,115,204,Niue (NIU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Niue,NIU,Other,50.9,2931,1484,108,51,98,244,Niue (NIU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Niue,NIU,Other,46.3,2840,1360,107,65,99,240,Niue (NIU) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Croatia,HRV,Europe,20.0,1167,888,590,500,713,326,Croatia (HRV) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Croatia,HRV,Europe,16.3,1209,935,546,499,639,336,Croatia (HRV) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Croatia,HRV,Europe,21.0,1372,911,664,627,562,312,Croatia (HRV) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Croatia,HRV,Europe,14.5,1449,1183,690,622,828,293,Croatia (HRV) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Croatia,HRV,Europe,19.0,1291,933,790,724,886,296,Croatia (HRV) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Croatia,HRV,Europe,32.8,1495,894,601,458,663,306,Croatia (HRV) - Europe. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,"Korea, Democratic People's Republic of",PRK,Other,37.4,2122,1387,49,29,59,53,"Korea, Democratic People's Republic of (PRK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2016,"Korea, Democratic People's Republic of",PRK,Other,40.4,2445,1595,57,30,67,64,"Korea, Democratic People's Republic of (PRK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2018,"Korea, Democratic People's Republic of",PRK,Other,33.2,2550,1933,52,29,49,55,"Korea, Democratic People's Republic of (PRK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2020,"Korea, Democratic People's Republic of",PRK,Other,45.1,2521,1551,62,29,57,61,"Korea, Democratic People's Republic of (PRK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2022,"Korea, Democratic People's Republic of",PRK,Other,42.3,2540,1852,64,25,55,67,"Korea, Democratic People's Republic of (PRK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2024,"Korea, Democratic People's Republic of",PRK,Other,46.0,2156,1456,64,24,63,70,"Korea, Democratic People's Republic of (PRK) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal."
+2014,Bangladesh,BGD,Asia,23.9,3487,2715,1105,818,899,280,Bangladesh (BGD) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Bangladesh,BGD,Asia,25.3,3770,2719,1098,855,925,287,Bangladesh (BGD) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Bangladesh,BGD,Asia,25.4,3841,2983,1147,812,1075,276,Bangladesh (BGD) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Bangladesh,BGD,Asia,28.9,3686,2743,1042,699,828,326,Bangladesh (BGD) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Bangladesh,BGD,Asia,37.8,3733,2320,1262,787,1021,334,Bangladesh (BGD) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Bangladesh,BGD,Asia,31.1,3835,2356,1102,859,1102,295,Bangladesh (BGD) - Asia. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Kazakhstan,KAZ,Other,23.7,1560,1291,184,126,195,83,Kazakhstan (KAZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Kazakhstan,KAZ,Other,25.6,1658,1256,198,144,237,80,Kazakhstan (KAZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Kazakhstan,KAZ,Other,30.1,1930,1349,213,149,241,86,Kazakhstan (KAZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Kazakhstan,KAZ,Other,31.8,2070,1450,262,173,224,81,Kazakhstan (KAZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Kazakhstan,KAZ,Other,23.9,1625,1249,209,157,244,82,Kazakhstan (KAZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Kazakhstan,KAZ,Other,23.9,1854,1511,213,148,199,93,Kazakhstan (KAZ) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,Puerto Rico,PRI,Other,42.7,263,154,77,43,95,21,Puerto Rico (PRI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,Puerto Rico,PRI,Other,40.3,324,174,100,67,84,23,Puerto Rico (PRI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,Puerto Rico,PRI,Other,42.5,283,143,91,60,78,21,Puerto Rico (PRI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,Puerto Rico,PRI,Other,44.0,269,128,83,55,73,25,Puerto Rico (PRI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,Puerto Rico,PRI,Other,45.8,275,152,87,46,95,22,Puerto Rico (PRI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,Puerto Rico,PRI,Other,46.7,272,132,105,62,111,25,Puerto Rico (PRI) - Other. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2014,United States,USA,Americas,39.8,195,104,328,225,288,185,United States (USA) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2016,United States,USA,Americas,33.5,216,126,260,199,291,196,United States (USA) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2018,United States,USA,Americas,35.9,166,103,284,189,299,176,United States (USA) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2020,United States,USA,Americas,35.4,201,121,244,171,256,190,United States (USA) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2022,United States,USA,Americas,44.1,186,101,335,194,413,195,United States (USA) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
+2024,United States,USA,Americas,42.5,255,140,344,209,367,201,United States (USA) - Americas. Indicadores anuales simulados para un dashboard de tipo censo bienal.
